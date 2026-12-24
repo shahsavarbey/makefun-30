@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AURELIA VALE: The Sunspire Atlas — Open World</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #10231a;
+      color: #fffdf4;
+      font-family: 'Trebuchet MS', Verdana, Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+    #game-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    canvas {
+      display: block;
+      background-color: #fff8e6;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.6);
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .instructions {
+      margin-top: 12px;
+      font-size: 13px;
+      color: #b8f1cc;
+      letter-spacing: 0.5px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div class="instructions">WASD or Arrows to walk and drive - E to enter a vehicle, talk, or step out - follow the gold marker - M map - J journal - P pause</div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
